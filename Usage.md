@@ -1,0 +1,3 @@
+Below is a labeled screenshot of the MAVIN application, for reference.  In this window, a Recruitment Curve analysis has been performed
+
+![](https://2a00baa4-a-62cb3a1a-s-sites.googlegroups.com/site/thehanlonlab/mavin/MEPViewer-interface-labeled-large-300.jpg?attachauth=ANoY7cqi2-9ljTxRIHd59Xh361YW1Pip_AgtbxiKrX9MkoeN-51Xy9OsAUYhZib7-B7AD1cHuePzszqhFqP-R9KSzGaY62hoMwjqNN6gwrIaLwvHkG8AzGLZ-9yb3mQQ95VciIXOXPUJ2bU7jYK76eE2GCrPD29LhTn-5cTwPtazhTHoYpyuXRByxdY9s6_q1cD2oSAfRZlySLmptJbB7zIbpj0zHoeu4MD6agVasrWfdu-YMchl-2OkOkGx9r2OBvYMM0ieIm-B&attredirects=0)
