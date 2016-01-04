@@ -8,7 +8,9 @@ Once Python 2 is correctly installed, the next step is installing the required d
 
 # Installing Dependencies on Windows
 
-This is easy since the necessary wheel archives have already been built.  First, install NumPy v1.9.2 linked to the Intel Math Kernel Library (MKL) by downloading one of these, and running
+This is easy since the necessary wheel archives have already been built.  First, install NumPy v1.9.2 linked to the Intel Math Kernel Library (MKL) by downloading one of these [NumPy 1.9.2 + MKL wheel archives](https://drive.google.com/folderview?id=0B5cy8Xwy7iU9bU5FdkZNbVFyZjg&usp=sharing).
+Install it with 
+
 `$ pip install <file>`
 
 (I had to host these myself because Gohlke took down his 1.9.2 since the next version has been released.  Sorry for the inconvenience.)
